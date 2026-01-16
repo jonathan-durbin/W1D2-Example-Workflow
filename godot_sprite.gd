@@ -13,3 +13,4 @@ func _process(delta: float) -> void:
 
 	if timer >= 3.0:
 		position.y = 500
+		timer = 0.0
