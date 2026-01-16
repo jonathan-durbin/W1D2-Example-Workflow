@@ -1,0 +1,8 @@
+[gd_scene load_steps=3 format=3 uid="uid://drqs3tc5c1a0j"]
+
+[ext_resource type="Texture2D" uid="uid://c3apqaaj43u07" path="res://icon.svg" id="1_ic0qq"]
+[ext_resource type="Script" uid="uid://1h8orwe00mmi" path="res://godot_sprite.gd" id="2_7j6n0"]
+
+[node name="GodotSprite" type="Sprite2D"]
+texture = ExtResource("1_ic0qq")
+script = ExtResource("2_7j6n0")

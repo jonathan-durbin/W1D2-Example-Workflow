@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3 uid="uid://dxleyu116g6lw"]
+
+[ext_resource type="PackedScene" uid="uid://drqs3tc5c1a0j" path="res://godot_sprite.tscn" id="1_ig7tw"]
+
+[node name="Main" type="Node2D"]
+
+[node name="GodotSprite" parent="." instance=ExtResource("1_ig7tw")]
+
+[node name="GodotSprite2" parent="." instance=ExtResource("1_ig7tw")]
