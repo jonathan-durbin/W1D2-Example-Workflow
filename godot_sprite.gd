@@ -2,8 +2,9 @@ extends Sprite2D
 
 
 var timer: float = 0.0
-var target_y_position: float = 0.0
-var is_first_position: bool = false
+# var target_y_position: float = 0.0
+var y_position_index: int = 0
+var y_positions: Array[float] = [0.0, 50.0, 100.0, 150.0, 200.0, 500.0]
 
 
 func _ready() -> void:
@@ -14,12 +15,7 @@ func _process(delta: float) -> void:
 	timer += delta
 
 	if timer >= 3.0:
-		if is_first_position:
-			target_y_position = randf_range(0.0, 1000.0)
-			is_first_position = false
-		else:
-			target_y_position = 0.0
-			is_first_position = true
+		y_position_index = (y_position_index + 1) % y_positions.size()
 		# Final step is to set position and reset the timer
-		position.y = target_y_position
+		position.y = y_positions[y_position_index]
 		timer = 0.0
